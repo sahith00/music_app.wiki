@@ -20,10 +20,10 @@
 ### App Design
 
 #### Objective
-[explain the goal of the app]
+<p>This app allows the user to play a tune on a provided keyboard. The app then adds chords to the tune and harmonizes to the tune in order to make it sound more complete.</p>
 
 #### Audience
-[who is this app targeting?]
+<p>Targeting all ages and all types of people. Mostly people who want to play music but who do not know how or cannot learn easily.</p>
 
 #### Experience
 [how will your users interact with this app?]
